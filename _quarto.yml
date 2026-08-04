@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  description: "A blog built with Quarto"
+  site-url: https://leejeahee.github.io
+  title: "leejeahee"
+  navbar:
+    right:
+      - about.qmd
+      - icon: github
+        href: https://github.com/leejeahee
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+
+
+
