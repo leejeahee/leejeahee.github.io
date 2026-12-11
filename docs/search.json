@@ -4,27 +4,55 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this blog"
+    "text": "자기소개를 작성하세요."
   },
   {
-    "objectID": "posts/welcome/index.html",
-    "href": "posts/welcome/index.html",
-    "title": "Welcome To My Blog",
+    "objectID": "projects/project-1/index.html",
+    "href": "projects/project-1/index.html",
+    "title": "프로젝트 1",
     "section": "",
-    "text": "This is the first post in a Quarto blog. Welcome!\n\nSince this post doesn’t specify an explicit image, the first image in the post will be used in the listing page of posts."
+    "text": "무엇을, 왜 만드는지."
   },
   {
-    "objectID": "posts/post-with-code/index.html",
-    "href": "posts/post-with-code/index.html",
-    "title": "Post With Code",
+    "objectID": "projects/project-1/index.html#개요",
+    "href": "projects/project-1/index.html#개요",
+    "title": "프로젝트 1",
     "section": "",
-    "text": "This is a post with executable code."
+    "text": "무엇을, 왜 만드는지."
+  },
+  {
+    "objectID": "projects/project-1/index.html#기술-스택",
+    "href": "projects/project-1/index.html#기술-스택",
+    "title": "프로젝트 1",
+    "section": "기술 스택",
+    "text": "기술 스택"
+  },
+  {
+    "objectID": "projects/project-1/index.html#주요-기능",
+    "href": "projects/project-1/index.html#주요-기능",
+    "title": "프로젝트 1",
+    "section": "주요 기능",
+    "text": "주요 기능"
+  },
+  {
+    "objectID": "projects/project-1/index.html#결과-배운-점",
+    "href": "projects/project-1/index.html#결과-배운-점",
+    "title": "프로젝트 1",
+    "section": "결과 / 배운 점",
+    "text": "결과 / 배운 점"
+  },
+  {
+    "objectID": "projects/project-1/index.html#링크",
+    "href": "projects/project-1/index.html#링크",
+    "title": "프로젝트 1",
+    "section": "링크",
+    "text": "링크\n\nGitHub:\nDemo:"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "blog",
+    "title": "Projects",
     "section": "",
-    "text": "Post With Code\n\n\n\nnews\n\ncode\n\nanalysis\n\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\nHarlow Malloc\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nAug 1, 2026\n\n\nTristan O’Malley\n\n\n\n\n\nNo matching items"
+    "text": "프로젝트 1\n\n\n\n준비 중\n\n\n\n한 줄 소개\n\n\n\n\n\n일치 없음"
   }
 ]

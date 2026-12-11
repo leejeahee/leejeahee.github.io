@@ -1,0 +1,22 @@
+---
+title: "프로젝트 1"
+description: "한 줄 소개"
+categories: [준비 중]
+order: 1              # 카드 순서
+# image: thumbnail.png   # 카드 썸네일: 이 폴더에 이미지 넣고 주석 해제
+---
+
+## 개요
+
+무엇을, 왜 만드는지.
+
+## 기술 스택
+
+## 주요 기능
+
+## 결과 / 배운 점
+
+## 링크
+
+- GitHub:
+- Demo:
